@@ -1,0 +1,52 @@
+## Build results and caches
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Roslyn temporary files
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.suo
+
+## JetBrains Rider
+.idea/
+*.sln.iml
+
+## Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## NuGet packages and restore artifacts
+*.nupkg
+*.snupkg
+**/packages/*
+!**/packages/build/
+project.lock.json
+project.assets.json
+*.nuget.props
+*.nuget.targets
+
+## Test results and code coverage
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.visualstudio.osx.download
+*.opencover.xml
+coverage*.json
+coverage*.xml
+
+## Environment & sensitive configuration
+appsettings*.local.json
+appsettings.Development.json
+.env
+.env.*
+secrets.json
+
+## OS generated files
+.DS_Store
+Thumbs.db
