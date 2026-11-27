@@ -1,6 +1,9 @@
 // Models/Device.cs
 namespace IoTTelemetryLab.Models;
 
+/// <summary>
+/// Represents a device that generates telemetry data, with a unique identifier, name, and a collection of associated telemetry records.
+/// </summary>
 public class Device
 {
     public int Id { get; set; }

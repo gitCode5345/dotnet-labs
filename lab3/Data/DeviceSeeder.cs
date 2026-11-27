@@ -4,8 +4,22 @@ using IoTTelemetryLab.Processing;
 
 namespace IoTTelemetryLab.Data;
 
+/// <summary>
+/// Provides methods to seed the database with initial device and telemetry data, 
+/// including generating raw readings and cleaning them before insertion.
+/// </summary>
 public static class DeviceSeeder
 {
+    /// <summary>
+    /// Seeds a device with the specified name and generates a batch of telemetry readings for it. 
+    /// The readings are cleaned to remove invalid values before being saved to the database. 
+    /// Each reading is assigned a random phase value (1, 2, or 3).
+    /// </summary>
+    /// <param name="context">The database context to use for seeding.</param>
+    /// <param name="deviceName">The name of the device to seed.</param>
+    /// <param name="readingCount">The number of readings to generate.</param>
+    /// <param name="minValue">The minimum value for the generated readings.</param>
+    /// <param name="maxValue">The maximum value for the generated readings.</param>
     public static void SeedDevice(
         AppDbContext context, string deviceName, int readingCount, double minValue, double maxValue)
     {
