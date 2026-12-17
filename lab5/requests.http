@@ -73,3 +73,14 @@ GET {{host}}/api/devices/1/readings/byphase/2?take=10
 
 ### 18. Варіант 3, Б: неіснуючий пристрій (404)
 GET {{host}}/api/devices/9999/readings/byphase/2
+
+### 19. Некоректний JSON (400 від [ApiController])
+POST {{host}}/api/devices
+Content-Type: application/json
+
+{ "name":
+
+### 20. Без Content-Type (415)
+POST {{host}}/api/devices
+
+{ "name": "x" }
